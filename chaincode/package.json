@@ -1,0 +1,21 @@
+{
+    "name": "supplychain-chaincode",
+    "version": "1.0.0",
+    "description": "Hyperledger Fabric chaincode for Supply Chain Tracker",
+    "main": "index.js",
+    "scripts": {
+        "test": "mocha --recursive",
+        "lint": "eslint ."
+    },
+    "dependencies": {
+        "fabric-contract-api": "^2.5.0",
+        "fabric-shim": "^2.5.0"
+    },
+    "devDependencies": {
+        "chai": "^4.3.0",
+        "mocha": "^10.2.0",
+        "eslint": "^8.0.0"
+    },
+    "author": "",
+    "license": "Apache-2.0"
+}

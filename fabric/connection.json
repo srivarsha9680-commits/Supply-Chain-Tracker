@@ -1,0 +1,10 @@
+{
+    "name": "placeholder",
+    "version": "1.0.0",
+    "client": {
+        "organization": "Org1"
+    },
+    "organizations": {},
+    "peers": {},
+    "orderers": {}
+}
